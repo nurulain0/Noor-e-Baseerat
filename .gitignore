@@ -1,0 +1,10 @@
+.gradle/
+build/
+app/build/
+zainab/build/
+local.properties
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/workspace.xml
+.DS_Store
